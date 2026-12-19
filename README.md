@@ -1,5 +1,5 @@
 # HoneyGuard-AI
-# HoneyGuard AI
+
 
 An AI-powered interaction honeypot that safely engages suspected scammers, extracts evidence, and correlates cases for investigators, with human approval at every step.
 
