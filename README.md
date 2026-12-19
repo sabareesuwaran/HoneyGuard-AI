@@ -1,5 +1,6 @@
 # HoneyGuard-AI
-
+## Screenshots
+![HoneyGuard AI dashboard](screenshots/screenshots.png)
 
 An AI-powered interaction honeypot that safely engages suspected scammers, extracts evidence, and correlates cases for investigators, with human approval at every step.
 
