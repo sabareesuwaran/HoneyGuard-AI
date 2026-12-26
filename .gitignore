@@ -1,0 +1,11 @@
+.env
+venv/
+env/
+__pycache__/
+database/*.db
+evidence/
+logs/
+.venv/
+node_modules/
+*.db
+exports/
