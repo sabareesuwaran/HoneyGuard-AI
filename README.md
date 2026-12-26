@@ -1,10 +1,4 @@
 # HoneyGuard-AI
-## Screenshots
-![HoneyGuard AI dashboard](screenshots/screenshots.png)
-
-An AI-powered interaction honeypot that safely engages suspected scammers, extracts evidence, and correlates cases for investigators, with human approval at every step.
-
-Built for the TN Police Hackathon 2026-27 (Problem: AI-powered interaction honeypot).
 
 ## Key features
 - **Jarvis-style command chat**: the investigator types or speaks a command, a local LLM turns it into a structured action.
